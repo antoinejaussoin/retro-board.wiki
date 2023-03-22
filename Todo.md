@@ -1,2 +1,3 @@
 - Robot.txt to not index games
 - Update email with Jlo changes
+- Multiple demo sessions bug
